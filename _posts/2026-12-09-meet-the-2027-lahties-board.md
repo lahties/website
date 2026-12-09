@@ -2,7 +2,7 @@
 layout: post
 title: Meet the 2027 LahtiES board
 date: 2026-12-09T15:00:00.000+02:00
-cover_image: /assets/images/whatsapp-image-2026-12-08-at-20.41.56.jpeg
+cover_image: /assets/images/photo_2026-12-09-15.37.44.jpeg
 description: Get to know the board for the next year
 author_name: Lahti Entrepreneurship Society
 author_type: Organization
